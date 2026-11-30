@@ -1,18 +1,18 @@
 ---
 layout: horoscopos
-title: capricornio 23 de noviembre 2026 al 29 de noviembre 2026 
-description: Horóscopo semanal capricornio 23 de noviembre 2026 al 29 de noviembre 2026. Tienes que enfriar recuerdos, tienes que dejar que se congelen. Sigue siendo amable incluso con tus enemigos, en vez de enfrentarte a ellos, sonríeles, demuestra que tú estás muy por encima del resto.
+title: capricornio 30 de noviembre 2026 al 06 de diciembre 2026 
+description: Horóscopo semanal capricornio 30 de noviembre 2026 al 06 de diciembre 2026. Tienes que enfriar recuerdos, tienes que dejar que se congelen. Sigue siendo amable incluso con tus enemigos, en vez de enfrentarte a ellos, sonríeles, demuestra que tú estás muy por encima del resto.
 permalink: /horoscopo-semanal-gratis/capricornio/
 home: FALSE
 keywords: horóscopo semanal, horóscopo de la semana, horóscopo, horóscopo gratis,horóscopos, horóscopo esperanza gracia, horoscopos capricornio la semana, horóscopos gratis, Tarot, Astrologia, Zodíaco, capricornio, horoscopo gratis, semanal
 horoscopo:
  signo: capricornio
  video: -DQpmrrAIeU
-ogimg: /images/zodiac/semanal_capricornio.png#2026-11-23
+ogimg: /images/zodiac/semanal_capricornio.png#2026-11-30
 sitemap:
  priority: 1
  changefreq: 'weekly'
- lastmod: '2026-11-23'
+ lastmod: '2026-11-30'
 ---
 
 
