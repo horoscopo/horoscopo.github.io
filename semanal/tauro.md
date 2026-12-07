@@ -1,18 +1,18 @@
 ---
 layout: horoscopos
-title: tauro 30 de noviembre 2026 al 06 de diciembre 2026 
-description: Horóscopo semanal tauro 30 de noviembre 2026 al 06 de diciembre 2026. Estás en una etapa súper confusa tauro, y tienes que abrir los ojos por ti mismo y decidir qué es lo que te apetece hacer ahora, pero no aguantes pensando que todo cambiará solo porque nada va a cambiar hasta que tú reacciones…
+title: tauro 07 de diciembre 2026 al 13 de diciembre 2026 
+description: Horóscopo semanal tauro 07 de diciembre 2026 al 13 de diciembre 2026. Estás en una etapa súper confusa tauro, y tienes que abrir los ojos por ti mismo y decidir qué es lo que te apetece hacer ahora, pero no aguantes pensando que todo cambiará solo porque nada va a cambiar hasta que tú reacciones…
 permalink: /horoscopo-semanal-gratis/tauro/
 home: FALSE
 keywords: horóscopo semanal, horóscopo de la semana, horóscopo, horóscopo gratis,horóscopos, horóscopo esperanza gracia, horoscopos tauro la semana, horóscopos gratis, Tarot, Astrologia, Zodíaco, tauro, horoscopo gratis, semanal
 horoscopo:
  signo: tauro
  video: -DQpmrrAIeU
-ogimg: /images/zodiac/semanal_tauro.png#2026-11-30
+ogimg: /images/zodiac/semanal_tauro.png#2026-12-07
 sitemap:
  priority: 1
  changefreq: 'weekly'
- lastmod: '2026-11-30'
+ lastmod: '2026-12-07'
 ---
 
 
