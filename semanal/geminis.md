@@ -1,18 +1,18 @@
 ---
 layout: horoscopos
-title: geminis 14 de diciembre 2026 al 20 de diciembre 2026 
-description: Horóscopo semanal geminis 14 de diciembre 2026 al 20 de diciembre 2026. Todo acaba cicatrizando, pero tienes que dejar que cicatrice géminis. No abras la herida constantemente, por el bien de todos… Y por el tuyo…
+title: geminis 21 de diciembre 2026 al 27 de diciembre 2026 
+description: Horóscopo semanal geminis 21 de diciembre 2026 al 27 de diciembre 2026. Todo acaba cicatrizando, pero tienes que dejar que cicatrice géminis. No abras la herida constantemente, por el bien de todos… Y por el tuyo…
 permalink: /horoscopo-semanal-gratis/geminis/
 home: FALSE
 keywords: horóscopo semanal, horóscopo de la semana, horóscopo, horóscopo gratis,horóscopos, horóscopo esperanza gracia, horoscopos geminis la semana, horóscopos gratis, Tarot, Astrologia, Zodíaco, geminis, horoscopo gratis, semanal
 horoscopo:
  signo: geminis
  video: -DQpmrrAIeU
-ogimg: /images/zodiac/semanal_geminis.png#2026-12-14
+ogimg: /images/zodiac/semanal_geminis.png#2026-12-21
 sitemap:
  priority: 1
  changefreq: 'weekly'
- lastmod: '2026-12-14'
+ lastmod: '2026-12-21'
 ---
 
 
