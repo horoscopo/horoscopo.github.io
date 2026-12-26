@@ -1,19 +1,19 @@
 ---
 layout: horoscopos
-title: Horoscopo Virgo Diciembre 2026
-description: El Horóscopo Diciembre de Virgo todo lo que tienen los astros preparados para este mes, amor, trabajo, familia. Todo sobre astrologia, tarot, predicciones. Horoscopo gratis en español, predicciones y astrología.
+title: Horoscopo Virgo Enero 2027
+description: El Horóscopo Enero de Virgo todo lo que tienen los astros preparados para este mes, amor, trabajo, familia. Todo sobre astrologia, tarot, predicciones. Horoscopo gratis en español, predicciones y astrología.
 permalink: /horoscopo-mensual/virgo/
 amplink: /horoscopo-mensual/amp/virgo/
 home: FALSE
-keywords: horóscopo diciembre, horoscopos en español, horóscopo Virgo diciembre , horóscopo esperanza gracia, horoscop, horóscopos gratis, horoscopo Virgo, Tarot, Astrologia, Zodíaco, Virgo, horoscopo gratis, horoscopo del mes 
+keywords: horóscopo enero, horoscopos en español, horóscopo Virgo enero , horóscopo esperanza gracia, horoscop, horóscopos gratis, horoscopo Virgo, Tarot, Astrologia, Zodíaco, Virgo, horoscopo gratis, horoscopo del mes 
 horoscopo:
  signo: virgo
  video: -DQpmrrAIeU
-ogimg: /images/mes/virgo_mes.png#2026-11-26
+ogimg: /images/mes/virgo_mes.png#2026-12-26
 sitemap:
  priority: 1
  changefreq: 'monthly'
- lastmod: '2026-11-26'
+ lastmod: '2026-12-26'
 ---
 
 

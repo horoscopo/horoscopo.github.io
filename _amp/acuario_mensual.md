@@ -1,17 +1,17 @@
 ---
 layout: amp
-title: Horoscopo Acuario Diciembre 2026 
+title: Horoscopo Acuario Enero 2027 
 permalink: /horoscopo-mensual/amp/acuario/
 normallink: /horoscopo-mensual/acuario/
 home: FALSE
 horoscopo:
  signo: acuario
  video: -DQpmrrAIeU
-ogimg: /images/mes/Acuario_mes.png#2026-11-26
+ogimg: /images/mes/Acuario_mes.png#2026-12-26
 sitemap:
  priority: 1
  changefreq: 'monthly'
- lastmod: '2026-11-26'
+ lastmod: '2026-12-26'
 ---
 
 

@@ -1,17 +1,17 @@
 ---
 layout: amp
-title: Horoscopo Piscis Diciembre 2026 
+title: Horoscopo Piscis Enero 2027 
 permalink: /horoscopo-mensual/amp/piscis/
 normallink: /horoscopo-mensual/piscis/
 home: FALSE
 horoscopo:
  signo: piscis
  video: -DQpmrrAIeU
-ogimg: /images/mes/Piscis_mes.png#2026-11-26
+ogimg: /images/mes/Piscis_mes.png#2026-12-26
 sitemap:
  priority: 1
  changefreq: 'monthly'
- lastmod: '2026-11-26'
+ lastmod: '2026-12-26'
 ---
 
 

@@ -1,17 +1,17 @@
 ---
 layout: amp
-title: Horoscopo Capricornio Diciembre 2026 
+title: Horoscopo Capricornio Enero 2027 
 permalink: /horoscopo-mensual/amp/capricornio/
 normallink: /horoscopo-mensual/capricornio/
 home: FALSE
 horoscopo:
  signo: capricornio
  video: -DQpmrrAIeU
-ogimg: /images/mes/Capricornio_mes.png#2026-11-26
+ogimg: /images/mes/Capricornio_mes.png#2026-12-26
 sitemap:
  priority: 1
  changefreq: 'monthly'
- lastmod: '2026-11-26'
+ lastmod: '2026-12-26'
 ---
 
 
